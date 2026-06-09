@@ -1,12 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Admin Login - College Events</title>
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
     <style>
         :root {
             --primary-color: #4F46E5;
@@ -26,7 +28,7 @@
             background: white;
             border-radius: 20px;
             padding: 40px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
             width: 100%;
             max-width: 400px;
         }
@@ -87,13 +89,14 @@
         }
     </style>
 </head>
+
 <body>
     <div class="login-container">
         <div class="login-header">
             <h2>Admin Login</h2>
             <p>Enter your credentials to access the admin panel</p>
         </div>
-        
+
         <div class="alert alert-danger" id="error-message">
             Invalid username or password!
         </div>
@@ -118,17 +121,17 @@
     <script>
         function login(event) {
             event.preventDefault();
-            
+
             const username = document.getElementById('username').value;
             const password = document.getElementById('password').value;
-            
-            if (username === 'abhishek' && password === 'abhishek') {
+
+            if (username === 'Shivang' && password === 'Shivang') {
                 localStorage.setItem('adminLoggedIn', 'true');
                 window.location.href = 'admin-panel.html';
             } else {
                 document.getElementById('error-message').style.display = 'block';
             }
-            
+
             return false;
         }
     </script>
@@ -137,4 +140,5 @@
     <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
     <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
 </body>
+
 </html>
